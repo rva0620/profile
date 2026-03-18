@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ROOVA - 개인 프로필</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-blue-950 text-gray-100 font-inter">
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 w-full bg-blue-950/80 backdrop-blur-md z-50 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <div class="text-2xl font-bold text-violet-400">ROOVA</div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex gap-8">
+        <a href="#about" class="nav-link transition hover:text-indigo-400">소개</a>
+        <a href="#skills" class="nav-link transition hover:text-indigo-400">기술</a>
+        <a href="#projects" class="nav-link transition hover:text-indigo-400">포트폴리오</a>
+        <a href="#contact" class="nav-link transition hover:text-indigo-400">연락</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-gray-300">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-800 border-t border-slate-700">
+      <div class="px-4 py-4 space-y-3">
+        <a href="#about" class="block nav-link hover:text-indigo-400">소개</a>
+        <a href="#skills" class="block nav-link hover:text-indigo-400">기술</a>
+        <a href="#projects" class="block nav-link hover:text-indigo-400">포트폴리오</a>
+        <a href="#contact" class="block nav-link hover:text-indigo-400">연락</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+    <!-- 배경 그라디언트 -->
+    <div class="absolute inset-0 bg-gradient-to-br from-blue-950 via-blue-900 to-violet-900/30 -z-10"></div>
+
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h1 class="text-6xl md:text-8xl font-bold mb-6 animate-fadeIn">
+        ROOVA
+      </h1>
+
+      <!-- 타이핑 애니메이션 -->
+      <div class="h-16 md:h-20 mb-8">
+        <p class="text-2xl md:text-4xl text-violet-300 font-semibold typing-animation">
+          <span id="typing-text">소프트웨어 프로세스 심사원 (SP)</span>
+          <span id="typing-cursor" class="animate-blink">|</span>
+        </p>
+      </div>
+
+      <p class="text-lg text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
+        경험과 전문성으로 소프트웨어 개발의 모든 분야에서 기여하는<br>
+        개발자이자 관리자, 그리고 혁신가입니다.
+      </p>
+
+      <div class="flex gap-4 justify-center flex-wrap">
+        <a href="#projects" class="px-8 py-3 bg-violet-600 hover:bg-violet-700 rounded-lg font-semibold transition">
+          포트폴리오 보기
+        </a>
+        <a href="#contact" class="px-8 py-3 border border-violet-500 text-violet-300 hover:bg-violet-500/10 rounded-lg font-semibold transition">
+          연락하기
+        </a>
+      </div>
+    </div>
+
+    <!-- 스크롤 인디케이터 -->
+    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <svg class="w-6 h-6 text-violet-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-blue-900/30">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">소개</h2>
+
+      <div class="grid md:grid-cols-2 gap-12 items-start">
+        <div class="fade-in-element">
+          <div class="flex justify-center md:justify-start mb-8">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="프로필 사진" class="w-64 h-64 rounded-full object-cover border-4 border-violet-500">
+          </div>
+          <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+            저는 소프트웨어 개발, 프로세스 심사, 그리고 팀 관리에 걸친 다양한 경험을 보유한 전문가입니다.
+            기술적 우수성과 프로세스 개선을 통해 조직의 성장을 이끌어가고 있습니다.
+          </p>
+          <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+            고급 개발 기술과 품질 관리 방법론을 결합하여, 효율적이고 신뢰성 높은 솔루션을 제공합니다.
+          </p>
+        </div>
+
+        <div class="fade-in-element">
+          <div class="space-y-4">
+            <div class="bg-blue-800/50 p-6 rounded-lg border border-blue-700">
+              <h3 class="text-xl font-semibold text-violet-400 mb-2">경기대학교</h3>
+              <p class="text-gray-300">전자공학과 학사</p>
+            </div>
+            <div class="bg-blue-800/50 p-6 rounded-lg border border-blue-700">
+              <h3 class="text-xl font-semibold text-violet-400 mb-2">대학원</h3>
+              <p class="text-gray-300">영상처리 석사</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 핵심 역량 -->
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold mb-8 text-center">핵심 역량</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="fade-in-element bg-blue-800/30 p-4 rounded-lg text-center border border-blue-700">
+            <div class="text-2xl mb-2">💻</div>
+            <p class="font-semibold">소프트웨어 개발</p>
+          </div>
+          <div class="fade-in-element bg-blue-800/30 p-4 rounded-lg text-center border border-blue-700">
+            <div class="text-2xl mb-2">✓</div>
+            <p class="font-semibold">프로세스 심사</p>
+          </div>
+          <div class="fade-in-element bg-blue-800/30 p-4 rounded-lg text-center border border-blue-700">
+            <div class="text-2xl mb-2">👥</div>
+            <p class="font-semibold">팀 관리</p>
+          </div>
+          <div class="fade-in-element bg-blue-800/30 p-4 rounded-lg text-center border border-blue-700">
+            <div class="text-2xl mb-2">🎯</div>
+            <p class="font-semibold">전략 수립</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-blue-950">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">기술 스택</h2>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- C -->
+        <div class="fade-in-element bg-blue-900 p-6 rounded-lg border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" class="w-16 h-16 mb-4">
+          <h3 class="text-xl font-semibold mb-2 text-violet-400">C</h3>
+          <p class="text-gray-400 text-sm mb-4">임베디드 및 저수준 프로그래밍</p>
+          <div class="w-full bg-slate-700 rounded-full h-2">
+            <div class="bg-violet-500 h-2 rounded-full" style="width: 90%"></div>
+          </div>
+        </div>
+
+        <!-- C++ -->
+        <div class="fade-in-element bg-blue-900 p-6 rounded-lg border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" class="w-16 h-16 mb-4">
+          <h3 class="text-xl font-semibold mb-2 text-indigo-400">C++</h3>
+          <p class="text-gray-400 text-sm mb-4">고성능 애플리케이션 개발</p>
+          <div class="w-full bg-slate-700 rounded-full h-2">
+            <div class="bg-indigo-500 h-2 rounded-full" style="width: 85%"></div>
+          </div>
+        </div>
+
+        <!-- MFC -->
+        <div class="fade-in-element bg-blue-900 p-6 rounded-lg border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="Visual Studio" class="w-16 h-16 mb-4">
+          <h3 class="text-xl font-semibold mb-2 text-indigo-400">MFC</h3>
+          <p class="text-gray-400 text-sm mb-4">Windows UI 프레임워크</p>
+          <div class="w-full bg-slate-700 rounded-full h-2">
+            <div class="bg-indigo-500 h-2 rounded-full" style="width: 80%"></div>
+          </div>
+        </div>
+
+        <!-- C# -->
+        <div class="fade-in-element bg-blue-900 p-6 rounded-lg border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" class="w-16 h-16 mb-4">
+          <h3 class="text-xl font-semibold mb-2 text-indigo-400">C#</h3>
+          <p class="text-gray-400 text-sm mb-4">.NET 기반 애플리케이션</p>
+          <div class="w-full bg-slate-700 rounded-full h-2">
+            <div class="bg-indigo-500 h-2 rounded-full" style="width: 82%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 추가 기술 -->
+      <div class="mt-12">
+        <h3 class="text-2xl font-bold mb-6">기타 기술</h3>
+        <div class="flex flex-wrap gap-3">
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">프로세스 심사</span>
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">소프트웨어 품질</span>
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">팀 리더십</span>
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">프로젝트 관리</span>
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">영상처리</span>
+          <span class="px-4 py-2 bg-blue-900 border border-blue-800 rounded-full text-sm">임베디드 시스템</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-blue-900/30">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">포트폴리오</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Project 1 -->
+        <div class="fade-in-element bg-blue-900 rounded-lg overflow-hidden border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=200&fit=crop&q=80" alt="소프트웨어 프로세스 심사 시스템" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">소프트웨어 프로세스 심사 시스템</h3>
+            <p class="text-gray-400 text-sm mb-4">
+              조직의 소프트웨어 개발 프로세스를 심사하고 개선방안을 제시하는 종합 시스템
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">C++</span>
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">프로세스</span>
+            </div>
+            <a href="#" class="text-violet-400 hover:text-violet-300 text-sm font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="fade-in-element bg-blue-900 rounded-lg overflow-hidden border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=200&fit=crop&q=80" alt="영상 처리 분석 도구" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">영상 처리 분석 도구</h3>
+            <p class="text-gray-400 text-sm mb-4">
+              디지털 영상 처리 및 분석을 위한 고성능 데스크톱 애플리케이션
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">C#</span>
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">영상처리</span>
+            </div>
+            <a href="#" class="text-violet-400 hover:text-violet-300 text-sm font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="fade-in-element bg-blue-900 rounded-lg overflow-hidden border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=400&h=200&fit=crop&q=80" alt="임베디드 제어 시스템" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">임베디드 제어 시스템</h3>
+            <p class="text-gray-400 text-sm mb-4">
+              실시간 임베디드 시스템의 안정적인 제어 및 모니터링 솔루션
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">C</span>
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">임베디드</span>
+            </div>
+            <a href="#" class="text-violet-400 hover:text-violet-300 text-sm font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="fade-in-element bg-blue-900 rounded-lg overflow-hidden border border-blue-800 hover:border-violet-500 transition">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=400&h=200&fit=crop&q=80" alt="팀 협업 관리 플랫폼" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-semibold mb-2">팀 협업 관리 플랫폼</h3>
+            <p class="text-gray-400 text-sm mb-4">
+              소프트웨어 개발팀의 프로젝트 관리 및 협업을 위한 통합 플랫폼
+            </p>
+            <div class="flex flex-wrap gap-2 mb-4">
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">C#</span>
+              <span class="px-2 py-1 bg-blue-800 text-xs rounded">관리</span>
+            </div>
+            <a href="#" class="text-violet-400 hover:text-violet-300 text-sm font-semibold">자세히 보기 →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-blue-950">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-4xl font-bold mb-12 text-center">연락하기</h2>
+
+      <div class="grid md:grid-cols-2 gap-12 mb-12">
+        <!-- 연락처 정보 -->
+        <div class="fade-in-element">
+          <div class="space-y-6">
+            <div class="flex gap-4 items-start">
+              <svg class="w-6 h-6 text-violet-400 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+              </svg>
+              <div>
+                <h3 class="text-lg font-semibold mb-1">이메일</h3>
+                <a href="mailto:contact@roova.com" class="text-gray-400 hover:text-indigo-400">contact@roova.com</a>
+              </div>
+            </div>
+
+            <div class="flex gap-4 items-start">
+              <svg class="w-6 h-6 text-violet-400 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
+                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+              </svg>
+              <div>
+                <h3 class="text-lg font-semibold mb-1">위치</h3>
+                <p class="text-gray-400">서울, 대한민국</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 연락 폼 -->
+        <div class="fade-in-element bg-blue-900/50 p-8 rounded-lg border border-blue-800">
+          <form id="contact-form" class="space-y-4">
+            <div>
+              <label class="block text-sm font-medium mb-2">이름</label>
+              <input type="text" name="name" required class="w-full px-4 py-2 bg-blue-950 border border-blue-800 rounded-lg focus:border-violet-500 focus:outline-none text-gray-100">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">이메일</label>
+              <input type="email" name="email" required class="w-full px-4 py-2 bg-slate-900 border border-slate-600 rounded-lg focus:border-indigo-500 focus:outline-none text-gray-100">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">메시지</label>
+              <textarea name="message" rows="4" required class="w-full px-4 py-2 bg-slate-900 border border-slate-600 rounded-lg focus:border-indigo-500 focus:outline-none text-gray-100 resize-none"></textarea>
+            </div>
+            <button type="submit" class="w-full px-4 py-2 bg-violet-600 hover:bg-violet-700 rounded-lg font-semibold transition">
+              메시지 전송
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-950 border-t border-blue-900 py-8">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <p class="text-gray-500">&copy; 2026 ROOVA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

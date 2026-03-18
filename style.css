@@ -1,0 +1,240 @@
+/* 폰트 설정 */
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* ============================================
+   애니메이션 정의
+   ============================================ */
+
+/* 페이드인 애니메이션 */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 타이핑 커서 깜박임 */
+@keyframes blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+/* 타이핑 애니메이션 (텍스트 입력) */
+@keyframes typing {
+  0% {
+    width: 0;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+/* 스크롤 시 페이드인 */
+@keyframes scrollFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 상향 움직임 (유동적) */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ============================================
+   클래스 적용
+   ============================================ */
+
+/* Hero 이름 애니메이션 */
+.animate-fadeIn {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+/* 타이핑 커서 */
+.animate-blink {
+  animation: blink 1s infinite;
+}
+
+/* 타이핑 텍스트 컨테이너 */
+.typing-animation {
+  display: inline-block;
+  min-height: 1em;
+}
+
+/* 스크롤 애니메이션 (IntersectionObserver 연동) */
+.fade-in-element {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: scrollFadeIn 0.6s ease-out forwards;
+}
+
+/* 스크롤 전 상태 (JavaScript에서 제어) */
+.fade-in-element.scroll-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 바운스 애니메이션 */
+.animate-bounce {
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ============================================
+   네비게이션 스타일
+   ============================================ */
+
+/* 활성 네비게이션 링크 */
+.nav-link {
+  position: relative;
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link.active {
+  color: #c4b5fd; /* violet-400 */
+}
+
+.nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #c4b5fd;
+  border-radius: 1px;
+}
+
+/* ============================================
+   카드 호버 효과
+   ============================================ */
+
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(139, 92, 246, 0.1);
+}
+
+/* ============================================
+   폼 스타일
+   ============================================ */
+
+input, textarea {
+  transition: all 0.3s ease;
+}
+
+input:focus, textarea:focus {
+  background-color: #172554;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+}
+
+/* ============================================
+   스크롤바 커스텀
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c1929;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #475569;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* ============================================
+   반응형 조정
+   ============================================ */
+
+@media (max-width: 768px) {
+  .typing-animation {
+    font-size: 1.5rem;
+  }
+
+  .fade-in-element {
+    animation-duration: 0.5s;
+  }
+}
+
+/* ============================================
+   유틸리티 클래스
+   ============================================ */
+
+/* 텍스트 그라디언트 */
+.text-gradient {
+  background: linear-gradient(135deg, #c4b5fd 0%, #06b6d4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 부드러운 백드롭 필터 */
+.backdrop-blur-md {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* 그림자 효과 */
+.shadow-xl-custom {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* 박스 그라디언트 배경 */
+.gradient-bg {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.1) 0%, rgba(6, 182, 212, 0.1) 100%);
+}
+
+/* ============================================
+   프린트 스타일
+   ============================================ */
+
+@media print {
+  nav, footer {
+    display: none;
+  }
+
+  body {
+    background-color: white;
+    color: black;
+  }
+}

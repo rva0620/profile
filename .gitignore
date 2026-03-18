@@ -1,0 +1,27 @@
+# Claude Code 메타데이터
+.claude/
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 환경 변수
+.env
+.env.local
+.env.*.local
+
+# OS 파일
+.DS_Store
+Thumbs.db
+.windows-build-tools
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 로그 파일
+*.log
